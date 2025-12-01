@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratan Tata — A Legacy of Vision & Values</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="hero-title">Ratan Tata</h1>
+            <p class="hero-subtitle">The Architect of Modern India's Global Dream</p>
+            <div class="scroll-indicator">
+                <span>Explore Legacy</span>
+                <div class="arrow-down"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="biography" class="section-dark">
+            <div class="container grid-2-col">
+                <div class="text-content" data-animate="fade-up">
+                    <h2 class="section-title">A Visionary's Journey</h2>
+                    <p class="lead-text">Born into the illustrious Tata family, Ratan Naval Tata redefined what it means
+                        to be an industrialist. His journey from the shop floors of Jamshedpur to the boardrooms of the
+                        world is a testament to humility and resilience.</p>
+                    <p>Educated at Cornell and Harvard, he returned to India with a global perspective, yet his heart
+                        remained rooted in the nation's progress. He didn't just inherit a legacy; he built a future.
+                    </p>
+                </div>
+                <div class="image-content" data-animate="fade-left">
+                    <img src="assets/hero_portrait.png" alt="Ratan Tata Portrait" class="framed-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="career" class="section-light">
+            <div class="container">
+                <h2 class="section-title text-center" data-animate="fade-up">Global Expansion & Innovation</h2>
+                <div class="grid-2-col reverse-mobile">
+                    <div class="image-content" data-animate="fade-right">
+                        <img src="assets/nano_concept.png" alt="Tata Nano Concept" class="full-width-image">
+                    </div>
+                    <div class="text-content" data-animate="fade-left">
+                        <h3>The People's Car & Beyond</h3>
+                        <p>Under his stewardship, the Tata Group dared to dream big. The launch of the <strong>Tata
+                                Nano</strong> challenged the global automotive industry to think about affordability and
+                            innovation.</p>
+                        <p>He orchestrated historic acquisitions including <strong>Jaguar Land Rover</strong>,
+                            <strong>Corus Steel</strong>, and <strong>Tetley Tea</strong>, transforming Tata from an
+                            Indian giant into a global powerhouse.</p>
+                        <ul class="feature-list">
+                            <li>Revenue grew over 40 times during his tenure.</li>
+                            <li>Operations expanded to over 100 countries.</li>
+                            <li>Pioneered ethical business practices globally.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="philanthropy" class="section-dark">
+            <div class="container">
+                <div class="grid-2-col">
+                    <div class="text-content" data-animate="fade-up">
+                        <h2 class="section-title">Heart of a Philanthropist</h2>
+                        <p class="lead-text">"I would like to be remembered as a person who made a difference in the
+                            lives of others."</p>
+                        <p>Through the <strong>Tata Trusts</strong>, Ratan Tata has channeled billions into healthcare,
+                            education, rural development, and water sanitation. His personal investments in startups
+                            also reflect his belief in the power of youth and technology to solve India's problems.</p>
+                    </div>
+                    <div class="image-content" data-animate="fade-left">
+                        <img src="assets/philanthropy.png" alt="Philanthropy and Social Impact" class="framed-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="legacy" class="section-gold">
+            <div class="container text-center">
+                <h2 class="section-title" data-animate="fade-up">Honors & Legacy</h2>
+                <p class="lead-text max-w-800 mx-auto" data-animate="fade-up">Recipient of the <strong>Padma
+                        Vibhushan</strong> and <strong>Padma Bhushan</strong>, Ratan Tata's true award is the respect of
+                    millions. He stands as a beacon of integrity in the corporate world.</p>
+                <div class="gallery-grid" data-animate="fade-up">
+                    <img src="assets/legacy_awards.png" alt="Awards and Recognition" class="gallery-item">
+                    <img src="assets/img_1.jpg" alt="Ratan Tata Portrait" class="gallery-item">
+                    <img src="assets/img_2.jpg" alt="Event Appearance" class="gallery-item">
+                    <img src="assets/img_3.jpg" alt="With Nano" class="gallery-item">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Ratan Tata</h2>
+                    <p>1937 — Forever Inspiring</p>
+                </div>
+                <div class="footer-links">
+                    <p>© 2025 Tribute Page. Designed with respect.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('[data-animate]').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
